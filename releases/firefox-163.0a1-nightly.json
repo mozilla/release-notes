@@ -283,6 +283,18 @@
       "tag": "HTML5"
     },
     {
+      "bug": 2055906,
+      "created": "2026-11-30T17:33:14.655647+00:00",
+      "id": 792606,
+      "is_public": true,
+      "modified": "2026-11-30T17:33:15.027481+00:00",
+      "note": "`getDisplayMedia()` now restores user activation once screen sharing starts, so sites can open a Picture-in-Picture window right after the screen-sharing picker closes.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "HTML5"
+    },
+    {
       "bug": 2081428,
       "created": "2026-11-17T16:36:33.844755+00:00",
       "id": 792558,
@@ -313,6 +325,42 @@
       "is_public": true,
       "modified": "2026-11-24T13:18:18.716195+00:00",
       "note": "Fixed labels in the find bar being hard to read when the browser theme and the web page used different color schemes.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2093284,
+      "created": "2026-11-30T17:31:12.767465+00:00",
+      "id": 792605,
+      "is_public": true,
+      "modified": "2026-11-30T17:31:13.311524+00:00",
+      "note": "Fixed Facebook reels going back to the previous page when the prompt to open the Facebook app was dismissed on [Firefox for Android][1].\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 1502610,
+      "created": "2026-11-30T17:34:00.623626+00:00",
+      "id": 792607,
+      "is_public": true,
+      "modified": "2026-11-30T17:34:01.006155+00:00",
+      "note": "Fixed links, labels and headings on some sites, such as Apple's product pages and W3C and ECMAScript specifications, unexpectedly breaking onto an extra line.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2008044,
+      "created": "2026-11-30T17:34:45.221709+00:00",
+      "id": 792608,
+      "is_public": true,
+      "modified": "2026-11-30T17:34:45.574918+00:00",
+      "note": "Fixed pasting more than one image into sites like Google Gemini, which rejected the later images because every pasted image had the same file name.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
