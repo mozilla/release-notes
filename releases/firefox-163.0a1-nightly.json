@@ -91,6 +91,18 @@
       "tag": "New"
     },
     {
+      "bug": 2085132,
+      "created": "2026-11-30T19:19:18.609571+00:00",
+      "id": 792615,
+      "is_public": true,
+      "modified": "2026-11-30T19:19:19.093116+00:00",
+      "note": "Starting with Firefox 161, Firefox Nightly supports swiping left or right on a touchscreen to go back or forward, on Windows and now Linux, and with a pen on Windows.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
