@@ -437,6 +437,30 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 2066687,
+      "created": "2026-12-01T16:02:30.369091+00:00",
+      "id": 792626,
+      "is_public": true,
+      "modified": "2026-12-01T16:02:30.817482+00:00",
+      "note": "On [Firefox for Android][1], fixed an intermittent issue where text in forms or scroll position may be lost when the app is in the background.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2079808,
+      "created": "2026-12-01T16:05:08.486906+00:00",
+      "id": 792627,
+      "is_public": true,
+      "modified": "2026-12-01T16:05:08.843086+00:00",
+      "note": "Fixed all open tabs sometimes being lost after restarting Firefox when using Split View.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
