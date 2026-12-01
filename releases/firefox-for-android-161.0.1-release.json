@@ -17,6 +17,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": ""
+    },
+    {
+      "bug": null,
+      "created": "2026-12-01T14:19:46.133804+00:00",
+      "id": 792625,
+      "is_public": true,
+      "modified": "2026-12-01T14:19:46.628565+00:00",
+      "note": "Various stability fixes. ([Bug 2090806][1], [Bug 2093654][2], [Bug 2066929][3]) \r\n\r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2090806 \r\n[2]: https://bugzilla.mozilla.org/show_bug.cgi?id=2093654 \r\n[3]: https://bugzilla.mozilla.org/show_bug.cgi?id=2066929",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox for Android",

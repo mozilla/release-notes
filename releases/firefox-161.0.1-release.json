@@ -29,6 +29,66 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 2092661,
+      "created": "2026-12-01T14:12:56.098776+00:00",
+      "id": 792620,
+      "is_public": true,
+      "modified": "2026-12-01T14:15:13.321094+00:00",
+      "note": "Fixed WebGL not working on some older Macs, such as the Mac mini (Late\u00a02014) and the 2015 MacBook Pro and MacBook Air, which caused some games and sites to fail to load. ([Bug 2092661][1]) \r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2092661",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2093782,
+      "created": "2026-12-01T14:13:32.758586+00:00",
+      "id": 792621,
+      "is_public": true,
+      "modified": "2026-12-01T14:13:33.266126+00:00",
+      "note": "Fixed images with a CSS filter not printing, even though they appeared in Print Preview. ([Bug 2093782][1]) \r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2093782",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2094645,
+      "created": "2026-12-01T14:14:10.048468+00:00",
+      "id": 792622,
+      "is_public": true,
+      "modified": "2026-12-01T14:14:10.597953+00:00",
+      "note": "Fixed insecure requests not being upgraded to HTTPS on some sites that send the upgrade-insecure-requests directive in a separate Content Security Policy. ([Bug 2094645][1]) \r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2094645",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2087615,
+      "created": "2026-12-01T14:14:32.027969+00:00",
+      "id": 792623,
+      "is_public": true,
+      "modified": "2026-12-01T14:14:32.533278+00:00",
+      "note": "Fixed distorted popup menus and a severe system memory leak on some Linux systems using KDE Plasma on Wayland, particularly with AMD graphics. ([Bug 2087615][1]) \r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2087615",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2067370,
+      "created": "2026-12-01T14:14:57.103733+00:00",
+      "id": 792624,
+      "is_public": true,
+      "modified": "2026-12-01T14:14:57.589754+00:00",
+      "note": "Fixed the PDF icon being hard to read on some screens. ([Bug 2067370][1]) [1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2067370",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
