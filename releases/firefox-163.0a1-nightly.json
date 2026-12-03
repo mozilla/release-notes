@@ -235,6 +235,18 @@
       "tag": "Changed"
     },
     {
+      "bug": 2030457,
+      "created": "2026-12-03T20:40:07.070444+00:00",
+      "id": 792685,
+      "is_public": true,
+      "modified": "2026-12-03T20:40:07.438789+00:00",
+      "note": "Scrolling with a mouse wheel or trackpad while holding `Alt` (`Option` on macOS) now scrolls the page instead of going back or forward in the tab's history, so an accidental key press no longer navigates away.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Changed"
+    },
+    {
       "bug": 2059840,
       "created": "2026-10-14T19:33:02.030411+00:00",
       "id": 792370,
