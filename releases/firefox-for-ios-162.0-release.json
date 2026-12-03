@@ -5,7 +5,20 @@
   "created": "2026-12-03T18:10:56.680597+00:00",
   "is_public": false,
   "modified": "2026-12-03T18:11:15.098968+00:00",
-  "notes": [],
+  "notes": [
+    {
+      "bug": null,
+      "created": "2026-04-16T16:21:36.528950+00:00",
+      "id": 791616,
+      "is_public": true,
+      "modified": "2026-12-03T18:56:49.504778+00:00",
+      "note": "Behind-the-scenes updates to keep your browsing steady, smooth, and responsive.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    }
+  ],
   "product": "Firefox for iOS",
   "release_date": "2026-12-06",
   "slug": "firefox-for-ios-162.0-release",
