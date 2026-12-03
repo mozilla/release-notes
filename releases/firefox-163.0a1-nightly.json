@@ -103,6 +103,42 @@
       "tag": "New"
     },
     {
+      "bug": 2095652,
+      "created": "2026-12-03T00:54:10.181230+00:00",
+      "id": 792630,
+      "is_public": true,
+      "modified": "2026-12-03T00:54:10.877362+00:00",
+      "note": "On [Firefox for Android][1], you can now move the homepage search bar to the middle of the screen under **Settings > Customize**, when your address bar is set to the top.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
+      "bug": null,
+      "created": "2026-12-03T00:55:21.375051+00:00",
+      "id": 792631,
+      "is_public": true,
+      "modified": "2026-12-03T00:55:21.737536+00:00",
+      "note": "[Firefox for Android][1] now offers a Darkest theme designed for OLED screens. Choose it in **Settings > Customize**.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
+      "bug": 2077472,
+      "created": "2026-12-03T00:59:02.388225+00:00",
+      "id": 792635,
+      "is_public": true,
+      "modified": "2026-12-03T00:59:02.730397+00:00",
+      "note": "Firefox View and the History sidebar now show which container each history entry belongs to, and deleting a container offers to also delete its browsing history, which is otherwise kept.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -163,6 +199,18 @@
       "tag": "Changed"
     },
     {
+      "bug": 2097406,
+      "created": "2026-12-03T00:56:59.613172+00:00",
+      "id": 792632,
+      "is_public": true,
+      "modified": "2026-12-03T00:57:00.018326+00:00",
+      "note": "Choosing what Firefox syncs now applies only to the device you're using, so each of your devices can sync different kinds of data.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Changed"
+    },
+    {
       "bug": 2059840,
       "created": "2026-10-14T19:33:02.030411+00:00",
       "id": 792370,
@@ -193,18 +241,6 @@
       "is_public": true,
       "modified": "2026-12-02T15:13:28.747679+00:00",
       "note": "Starting with Firefox 161, Firefox Nightly supports the CSS `text-autospace-size` [property][1], which sets the width of the space `text-autospace: normal` adds between ideographic text, such as Chinese or Japanese, and other text.\r\n\r\n\r\n  [1]: https://github.com/w3c/csswg-drafts/issues/8510#issuecomment-6438888621",
-      "progressive_rollout": false,
-      "relevant_countries": [],
-      "sort_num": 0,
-      "tag": "HTML5"
-    },
-    {
-      "bug": 2088337,
-      "created": "2026-11-06T02:45:41.538410+00:00",
-      "id": 792511,
-      "is_public": true,
-      "modified": "2026-12-02T15:13:28.747679+00:00",
-      "note": "Starting with Firefox 162, Firefox Nightly now supports the [`ident()`][1] arbitrary substitution function, which allows authors to dynamically construct identifiers by concatenating other values. The `ident()` function can be used wherever an `<ident>` is accepted.\r\n\r\n\r\n  [1]: https://drafts.csswg.org/css-values-5/#ident",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
@@ -343,6 +379,18 @@
       "tag": "HTML5"
     },
     {
+      "bug": 2096355,
+      "created": "2026-12-03T01:00:02.490344+00:00",
+      "id": 792636,
+      "is_public": true,
+      "modified": "2026-12-03T01:00:02.847663+00:00",
+      "note": "Firefox now supports the `ident()` arbitrary substitution function, which allows authors to dynamically construct identifiers by concatenating other values. The `ident()` function can be used wherever an `<ident>` is accepted.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "HTML5"
+    },
+    {
       "bug": 2081428,
       "created": "2026-11-17T16:36:33.844755+00:00",
       "id": 792558,
@@ -457,6 +505,30 @@
       "is_public": true,
       "modified": "2026-12-02T15:14:51.483546+00:00",
       "note": "Fixed all open tabs sometimes being lost after restarting Firefox when using Split View.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2085951,
+      "created": "2026-12-03T00:57:41.155188+00:00",
+      "id": 792633,
+      "is_public": true,
+      "modified": "2026-12-03T00:57:41.502988+00:00",
+      "note": "Fixed dates, times and numbers in parts of the Firefox interface not following the operating system's regional format settings.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2086209,
+      "created": "2026-12-03T00:58:19.013122+00:00",
+      "id": 792634,
+      "is_public": true,
+      "modified": "2026-12-03T00:58:19.389256+00:00",
+      "note": "Opening a saved tab group in a new window now loads only the selected tab, instead of loading every tab at once and playing any media in them.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
