@@ -67,6 +67,18 @@
       "tag": "New"
     },
     {
+      "bug": 2091863,
+      "created": "2026-12-03T20:34:57.968921+00:00",
+      "id": 792683,
+      "is_public": true,
+      "modified": "2026-12-03T20:35:39.986012+00:00",
+      "note": "Starting with Firefox 163, when text on a page is selected, Firefox Nightly shows an actions menu with additional options for searching and copying the selected text, in addition to the previously supported action of asking AI for users that have set up the AI chatbot sidebar.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
