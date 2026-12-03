@@ -1,0 +1,41 @@
+{
+  "bug_list": "",
+  "bug_search_url": "",
+  "channel": "Release",
+  "created": "2026-12-03T17:42:09.420783+00:00",
+  "is_public": false,
+  "modified": "2026-12-03T17:43:29.380940+00:00",
+  "notes": [
+    {
+      "bug": null,
+      "created": "2026-12-03T17:43:02.179508+00:00",
+      "id": 792641,
+      "is_public": true,
+      "modified": "2026-12-03T17:43:46.637478+00:00",
+      "note": "Various [security fixes][1].\r\n\r\n\r\n  [1]: https://www.mozilla.org/security/advisories/mfsa2026",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": null,
+      "created": "2026-12-03T17:43:05.910532+00:00",
+      "id": 792642,
+      "is_public": true,
+      "modified": "2026-12-03T17:45:05.027096+00:00",
+      "note": "With the release of Firefox 162, we are pleased to welcome the developers who contributed their first code change to Firefox in this release, 21 of whom were brand new volunteers! Please join us in thanking each of these diligent and enthusiastic individuals, and take a look at their contributions:\r\n\r\n* Adolfo Ochagav\u00eda: <a href=\"https://bugzilla.mozilla.org/2091824\">2091824</a>\r\n* Adriaan: <a href=\"https://bugzilla.mozilla.org/2081651\">2081651</a>\r\n* Andrew Tu: <a href=\"https://bugzilla.mozilla.org/2089979\">2089979</a>\r\n* Astor Wu: <a href=\"https://bugzilla.mozilla.org/2089097\">2089097</a>, <a href=\"https://bugzilla.mozilla.org/2089099\">2089099</a>\r\n* blablou404: <a href=\"https://bugzilla.mozilla.org/2089978\">2089978</a>\r\n* Cameron Dawson [:camd]: <a href=\"https://bugzilla.mozilla.org/2088612\">2088612</a>\r\n* Elisey: <a href=\"https://bugzilla.mozilla.org/2060385\">2060385</a>\r\n* Espen Hovlandsdal: <a href=\"https://bugzilla.mozilla.org/1646932\">1646932</a>\r\n* Franz: <a href=\"https://bugzilla.mozilla.org/2029836\">2029836</a>\r\n* gorg: <a href=\"https://bugzilla.mozilla.org/2086914\">2086914</a>\r\n* Ignat Remizov: <a href=\"https://bugzilla.mozilla.org/2053470\">2053470</a>\r\n* joao: <a href=\"https://bugzilla.mozilla.org/2090091\">2090091</a>\r\n* Matheus Gatti Guedes: <a href=\"https://bugzilla.mozilla.org/2092040\">2092040</a>\r\n* Melchior: <a href=\"https://bugzilla.mozilla.org/2089983\">2089983</a>\r\n* Mitar: <a href=\"https://bugzilla.mozilla.org/2064100\">2064100</a>, <a href=\"https://bugzilla.mozilla.org/2090009\">2090009</a>, <a href=\"https://bugzilla.mozilla.org/2090734\">2090734</a>, <a href=\"https://bugzilla.mozilla.org/2090791\">2090791</a>\r\n* Nikolai Nyegaard: <a href=\"https://bugzilla.mozilla.org/2085322\">2085322</a>\r\n* Paras Pandey: <a href=\"https://bugzilla.mozilla.org/2090681\">2090681</a>\r\n* Paul Menzel: <a href=\"https://bugzilla.mozilla.org/2092225\">2092225</a>\r\n* Raushan Kumar: <a href=\"https://bugzilla.mozilla.org/2090063\">2090063</a>\r\n* Samuel Ye: <a href=\"https://bugzilla.mozilla.org/2089975\">2089975</a>, <a href=\"https://bugzilla.mozilla.org/2089977\">2089977</a>\r\n* Younes Serraj: <a href=\"https://bugzilla.mozilla.org/2062777\">2062777</a>",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Community"
+    }
+  ],
+  "product": "Firefox",
+  "release_date": "2026-12-08",
+  "slug": "firefox-162.0-release",
+  "system_requirements": "## Windows\r\n\r\n### Operating Systems (32-bit and 64-bit)\r\n - Windows 10 or later\r\n\r\n### Recommended Hardware\r\n-  1 gigahertz (GHz) or faster compatible processor or System on a Chip (SoC)\r\n-  1GB of RAM / 2GB of RAM for the 64-bit version\r\n-  500MB of hard drive space\r\n\r\n---\r\n\r\n## Mac\r\n\r\n### Operating Systems\r\n- macOS 10.15 or later \r\n\r\n### Recommended Hardware\r\n- Macintosh computer with an Intel x86 or Apple silicon processor\r\n- 512 MB of RAM\r\n- 200 MB hard drive space\r\n\r\n---\r\n\r\n## GNU/Linux\r\n\r\n### Software Requirements\r\n\r\n*Please note that GNU/Linux distributors may provide packages for your distribution which have different requirements.*\r\n\r\n\r\n- Firefox will not run at all without the following libraries or packages:\r\n    - glibc 2.17 or higher (glibc 2.28 or higher on arm64)\r\n    - GTK+ 3.14 or higher\r\n    - libglib 2.42 or higher\r\n    - libstdc++ 4.8.1 or higher (libstdc++ 6.0 or higher on arm64)\r\n    - X.Org 1.0 or higher (1.7 or higher is recommended)\r\n- For optimal functionality, we recommend the following libraries or packages:\r\n    - DBus 1.0 or higher\r\n    - NetworkManager 0.7 or higher\r\n    - PulseAudio",
+  "text": "",
+  "title": "Firefox 162.0 Release",
+  "version": "162.0"
+}
