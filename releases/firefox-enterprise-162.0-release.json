@@ -1,0 +1,101 @@
+{
+  "bug_list": "",
+  "bug_search_url": "",
+  "channel": "Release",
+  "created": "2026-12-04T09:37:42.108283+00:00",
+  "is_public": false,
+  "modified": "2026-12-04T09:37:42.107928+00:00",
+  "notes": [
+    {
+      "bug": 2068954,
+      "created": "2026-12-04T09:39:20.252023+00:00",
+      "id": 792686,
+      "is_public": true,
+      "modified": "2026-12-04T09:39:21.252224+00:00",
+      "note": "Firefox Enterprise now records an `access_connector.domain_access_started` event in the enterprise telemetry ping the first time a page on each domain loads through the Access Connector. The event includes the domain name and covers private windows, and each domain is recorded again after the connector reconnects.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
+      "bug": 2073100,
+      "created": "2026-12-04T09:39:54.989268+00:00",
+      "id": 792687,
+      "is_public": true,
+      "modified": "2026-12-04T09:39:55.591534+00:00",
+      "note": "Users can no longer turn on Smart Window in Firefox Enterprise.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Changed"
+    },
+    {
+      "bug": 2101204,
+      "created": "2026-12-04T09:40:36.911311+00:00",
+      "id": 792688,
+      "is_public": true,
+      "modified": "2026-12-04T09:40:37.504613+00:00",
+      "note": "The browser's connection to the Admin Console now goes through the configured proxy. Before this release, it always connected directly, which broke the connection on networks that require a proxy.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2027006,
+      "created": "2026-12-04T09:41:18.733410+00:00",
+      "id": 792689,
+      "is_public": true,
+      "modified": "2026-12-04T09:41:19.247361+00:00",
+      "note": "The browser no longer closes after sign-in when the Admin Console is only reachable with a certificate added by a local [SecurityDevices][1] or [Certificates][2] policy.\r\n\r\n  [1]: https://firefox-admin-docs.mozilla.org/reference/policies/securitydevices/\r\n  [2]: https://firefox-admin-docs.mozilla.org/reference/policies/certificates/",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2088299,
+      "created": "2026-12-04T09:41:41.341719+00:00",
+      "id": 792690,
+      "is_public": true,
+      "modified": "2026-12-04T09:41:41.812778+00:00",
+      "note": "The built-in DLP agent can now analyze files and pasted text up to 1984 MiB, and uses much less memory doing it. Before this release, analysis failed for content larger than about 256 MiB. Content over the new limit gets the default result, as when analysis fails.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2090015,
+      "created": "2026-12-04T09:42:00.031113+00:00",
+      "id": 792691,
+      "is_public": true,
+      "modified": "2026-12-04T09:42:00.634324+00:00",
+      "note": "The [AIChatbot][1] policy now accepts `Mistral Vibe` under `Providers.BuiltIn`. The old `Le Chat Mistral` name has had no effect since the provider was renamed.\r\n\r\n  [1]: https://firefox-admin-docs.mozilla.org/reference/policies/aichatbot/",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2099631,
+      "created": "2026-12-04T09:42:16.718043+00:00",
+      "id": 792692,
+      "is_public": true,
+      "modified": "2026-12-04T09:42:17.242091+00:00",
+      "note": "Firefox Enterprise installed from the macOS `.pkg` installer no longer asks for an administrator password to update.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    }
+  ],
+  "product": "Firefox Enterprise",
+  "release_date": "2026-12-08",
+  "slug": "firefox-enterprise-162.0-release",
+  "system_requirements": "**Prerequisites:** To use the Firefox Enterprise browser, your organization must first deploy the Admin Console on its own infrastructure. [Request early access][1] to get started.\r\n\r\n## Windows\r\n\r\n### Operating Systems (64-bit)\r\n - Windows 10 or later\r\n\r\n### Recommended Hardware\r\n-  1 gigahertz (GHz) or faster compatible processor or System on a Chip (SoC)\r\n-  2GB of RAM\r\n-  500MB of hard drive space\r\n\r\n---\r\n\r\n## Mac\r\n\r\n### Operating Systems\r\n- macOS 10.15 or later \r\n\r\n### Recommended Hardware\r\n- Macintosh computer with an Intel x86 or Apple silicon processor\r\n- 512 MB of RAM\r\n- 200 MB hard drive space\r\n\r\n---\r\n\r\n## GNU/Linux\r\n\r\n### Software Requirements\r\n\r\n*Please note that GNU/Linux distributors may provide packages for your distribution which have different requirements.*\r\n\r\n- Firefox will not run at all without the following libraries or packages:\r\n    - glibc 2.17 or higher (glibc 2.28 or higher on arm64)\r\n    - GTK+ 3.14 or higher\r\n    - libglib 2.42 or higher\r\n    - libstdc++ 4.8.1 or higher (libstdc++ 6.0 or higher on arm64)\r\n    - X.Org 1.0 or higher (1.7 or higher is recommended)\r\n- For optimal functionality, we recommend the following libraries or packages:\r\n    - DBus 1.0 or higher\r\n    - NetworkManager 0.7 or higher\r\n    - PulseAudio\r\n\r\n  [1]: https://www.firefox.com/enterprise/contact/",
+  "text": "Firefox Enterprise 162 builds on Firefox 162, including its security fixes and web platform improvements. See the [Firefox 162 release notes][1] for details.\r\n\r\n  [1]: https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+  "title": "Firefox Enterprise 162.0 Release",
+  "version": "162.0"
+}
