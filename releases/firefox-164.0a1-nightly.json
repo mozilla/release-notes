@@ -245,6 +245,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Developer"
+    },
+    {
+      "bug": 2047569,
+      "created": "2026-12-05T13:59:24.671414+00:00",
+      "id": 792694,
+      "is_public": true,
+      "modified": "2026-12-05T13:59:24.671014+00:00",
+      "note": "Starting with Firefox 164, the Developer Tools in Firefox Nightly show a tooltip in the Rules view that explains how the values of CSS properties are computed.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Developer"
     }
   ],
   "product": "Firefox",
