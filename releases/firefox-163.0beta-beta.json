@@ -187,6 +187,18 @@
       "tag": "HTML5"
     },
     {
+      "bug": 2044103,
+      "created": "2026-12-05T16:43:36.919123+00:00",
+      "id": 792695,
+      "is_public": true,
+      "modified": "2026-12-05T16:43:37.393054+00:00",
+      "note": "Web fonts using version 2 of the OpenType axis variation table (avar2) now render correctly on all platforms, and `@font-face` supports `tech(variations-avarv2)`.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "HTML5"
+    },
+    {
       "bug": 1873907,
       "created": "2026-11-30T17:38:13.421917+00:00",
       "id": 792611,
