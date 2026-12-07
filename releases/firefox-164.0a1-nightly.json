@@ -91,6 +91,18 @@
       "tag": "New"
     },
     {
+      "bug": 1116391,
+      "created": "2026-12-07T19:50:49.860330+00:00",
+      "id": 792698,
+      "is_public": true,
+      "modified": "2026-12-07T19:50:50.313495+00:00",
+      "note": "Firefox on macOS now offers a Look Up item in the context menu, which shows the system dictionary entry for the selected word.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
