@@ -259,6 +259,18 @@
       "tag": "HTML5"
     },
     {
+      "bug": 1962618,
+      "created": "2026-12-07T20:06:40.782673+00:00",
+      "id": 792699,
+      "is_public": true,
+      "modified": "2026-12-07T20:06:40.782463+00:00",
+      "note": "Firefox now supports the legacy `-webkit-box-decoration-break` property as an alias of [`box-decoration-break`][1], to improve compatibility with websites that only use the prefixed form.\r\n\r\n\r\n  [1]: https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "HTML5"
+    },
+    {
       "bug": 2081428,
       "created": "2026-11-17T16:36:33.844755+00:00",
       "id": 792558,
