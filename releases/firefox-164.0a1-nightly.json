@@ -127,6 +127,18 @@
       "tag": "New"
     },
     {
+      "bug": 2101683,
+      "created": "2026-12-08T18:02:48.367384+00:00",
+      "id": 792705,
+      "is_public": true,
+      "modified": "2026-12-08T18:02:49.019961+00:00",
+      "note": "Starting with Firefox 164, [Firefox for Android Nightly][1] can play a video in a picture-in-picture window from the toolbar icon while browsing other pages in Firefox.\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
