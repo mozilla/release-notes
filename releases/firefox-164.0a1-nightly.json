@@ -103,6 +103,18 @@
       "tag": "New"
     },
     {
+      "bug": 1866823,
+      "created": "2026-12-08T14:17:23.705885+00:00",
+      "id": 792701,
+      "is_public": true,
+      "modified": "2026-12-08T14:17:24.283045+00:00",
+      "note": "Right-clicking a page now offers Translate Page, which translates the whole page directly without first opening the Translations panel.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -293,6 +305,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Developer"
+    },
+    {
+      "bug": 1901177,
+      "created": "2026-12-08T14:16:06.957840+00:00",
+      "id": 792700,
+      "is_public": true,
+      "modified": "2026-12-08T14:16:07.658254+00:00",
+      "note": "Fixed screen readers continuing to read a page in its original language after the page's language changes, such as when it is translated by Firefox.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
