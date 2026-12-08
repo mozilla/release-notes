@@ -115,6 +115,18 @@
       "tag": "New"
     },
     {
+      "bug": 2100039,
+      "created": "2026-12-08T17:14:19.052612+00:00",
+      "id": 792704,
+      "is_public": true,
+      "modified": "2026-12-08T17:14:19.474605+00:00",
+      "note": "Starting with Firefox 164, [Firefox for Android Nightly][1] shows a tab group strip.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
