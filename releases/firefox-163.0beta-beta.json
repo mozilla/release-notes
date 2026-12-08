@@ -353,6 +353,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 2069282,
+      "created": "2026-12-08T15:05:57.425096+00:00",
+      "id": 792703,
+      "is_public": true,
+      "modified": "2026-12-08T15:05:57.763609+00:00",
+      "note": "Fixed sites asking for microphone access (including for speech recognition) again during the same visit after it had been allowed.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",

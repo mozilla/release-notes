@@ -307,6 +307,18 @@
       "tag": "Developer"
     },
     {
+      "bug": 2088017,
+      "created": "2026-12-08T15:05:12.965848+00:00",
+      "id": 792702,
+      "is_public": true,
+      "modified": "2026-12-08T15:05:21.668631+00:00",
+      "note": "Starting with Firefox 163, Firefox Nightly's Developer Tools Application panel has a Speculative Loads tab showing the Speculation Rules prefetches a page started and whether navigation used them.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Developer"
+    },
+    {
       "bug": 1901177,
       "created": "2026-12-08T14:16:06.957840+00:00",
       "id": 792700,
