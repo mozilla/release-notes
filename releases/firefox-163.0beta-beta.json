@@ -91,6 +91,18 @@
       "tag": "New"
     },
     {
+      "bug": 2094447,
+      "created": "2026-12-09T15:40:43.385727+00:00",
+      "id": 792711,
+      "is_public": true,
+      "modified": "2026-12-09T15:41:20.530397+00:00",
+      "note": "The first time a tab group is created, a Tab Groups button is now added to the toolbar to quickly find and reopen tab groups.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2073998,
       "created": "2026-11-23T20:34:21.515250+00:00",
       "id": 792590,
@@ -361,6 +373,18 @@
       "is_public": true,
       "modified": "2026-12-08T15:05:57.763609+00:00",
       "note": "Fixed sites asking for microphone access (including for speech recognition) again during the same visit after it had been allowed.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2095097,
+      "created": "2026-12-09T15:39:10.975655+00:00",
+      "id": 792710,
+      "is_public": true,
+      "modified": "2026-12-09T15:39:11.519755+00:00",
+      "note": "Fixed DRM-protected video failing to play on Windows when the Firefox profile is stored on a network drive.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,

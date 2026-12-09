@@ -163,6 +163,18 @@
       "tag": "New"
     },
     {
+      "bug": 2094447,
+      "created": "2026-12-09T15:40:43.385727+00:00",
+      "id": 792711,
+      "is_public": true,
+      "modified": "2026-12-09T15:41:20.530397+00:00",
+      "note": "The first time a tab group is created, a Tab Groups button is now added to the toolbar to quickly find and reopen tab groups.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -613,6 +625,18 @@
       "is_public": true,
       "modified": "2026-12-07T17:22:48.196607+00:00",
       "note": "Fixed signing in to some sites, such as Charles Schwab, getting stuck on the login page when using a password manager's sign-in prompt.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2095097,
+      "created": "2026-12-09T15:39:10.975655+00:00",
+      "id": 792710,
+      "is_public": true,
+      "modified": "2026-12-09T15:39:11.519755+00:00",
+      "note": "Fixed DRM-protected video failing to play on Windows when the Firefox profile is stored on a network drive.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
