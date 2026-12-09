@@ -139,6 +139,30 @@
       "tag": "New"
     },
     {
+      "bug": 2098183,
+      "created": "2026-12-09T14:25:35.005253+00:00",
+      "id": 792708,
+      "is_public": true,
+      "modified": "2026-12-09T14:25:35.919990+00:00",
+      "note": "On Windows, you can now turn off [website notifications while Firefox is close][1]d right from a notification. Open the \"...\" menu on the notification and choose \"Don't notify me when Firefox is closed\".\r\n\r\n\r\n  [1]: https://support.mozilla.org/kb/closed-browser-notifications",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
+      "bug": 1669335,
+      "created": "2026-12-09T14:29:28.923123+00:00",
+      "id": 792709,
+      "is_public": true,
+      "modified": "2026-12-09T14:29:29.762199+00:00",
+      "note": "Text selection and screen reader support for scientific PDFs has been improved.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -301,6 +325,18 @@
       "is_public": true,
       "modified": "2026-12-07T20:06:40.782463+00:00",
       "note": "Firefox now supports the legacy `-webkit-box-decoration-break` property as an alias of [`box-decoration-break`][1], to improve compatibility with websites that only use the prefixed form.\r\n\r\n\r\n  [1]: https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "HTML5"
+    },
+    {
+      "bug": 2059841,
+      "created": "2026-12-09T14:24:03.476836+00:00",
+      "id": 792707,
+      "is_public": true,
+      "modified": "2026-12-09T14:24:04.266049+00:00",
+      "note": "Firefox now takes the transforms of an `anchor` element into account when positioning elements with [CSS anchor positioning][1].\r\n\r\n\r\n  [1]: https://developer.mozilla.org/docs/Web/CSS/Guides/Anchor_positioning",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
