@@ -187,6 +187,18 @@
       "tag": "New"
     },
     {
+      "bug": 2101798,
+      "created": "2026-12-09T18:38:09.251518+00:00",
+      "id": 792714,
+      "is_public": true,
+      "modified": "2026-12-09T18:38:10.032061+00:00",
+      "note": "Firefox on macOS now reports touchscreens to web pages, as it already does on Windows and Linux.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
