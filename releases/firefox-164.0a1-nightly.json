@@ -163,6 +163,18 @@
       "tag": "New"
     },
     {
+      "bug": 1979174,
+      "created": "2026-12-09T16:46:02.779103+00:00",
+      "id": 792712,
+      "is_public": true,
+      "modified": "2026-12-09T16:46:03.172182+00:00",
+      "note": "The [Tabs from other devices][1] sidebar panel now shows tab groups synced from other devices.\r\n\r\n\r\n  [1]: https://support.mozilla.org/en-US/kb/use-sidebar-access-tools-and-vertical-tabs#w_manage-tabs-from-devices-you-sync-with-your-mozilla-account",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
