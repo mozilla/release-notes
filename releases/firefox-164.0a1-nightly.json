@@ -175,6 +175,18 @@
       "tag": "New"
     },
     {
+      "bug": 2100583,
+      "created": "2026-12-09T17:07:15.185065+00:00",
+      "id": 792713,
+      "is_public": true,
+      "modified": "2026-12-09T17:07:15.841925+00:00",
+      "note": "Firefox now supports ML-DSA post-quantum signatures in TLS. [Learn more][1].\r\n\r\n[1]: https://blog.mozilla.org/mozilla/post-quantum-transition/",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
