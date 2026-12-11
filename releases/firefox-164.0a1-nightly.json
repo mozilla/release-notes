@@ -199,6 +199,18 @@
       "tag": "New"
     },
     {
+      "bug": 2098894,
+      "created": "2026-12-11T18:36:03.907255+00:00",
+      "id": 792717,
+      "is_public": true,
+      "modified": "2026-12-11T18:36:03.906989+00:00",
+      "note": "Added an unassigned keyboard shortcut for unloading tabs, which can be set in [Firefox's keyboard shortcut customization][1].\r\n\r\n\r\n  [1]: https://support.mozilla.org/kb/customize-keyboard-shortcuts-firefox",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -433,6 +445,18 @@
       "is_public": true,
       "modified": "2026-12-09T14:20:28.606767+00:00",
       "note": "Fixed `position: sticky` elements inside a `position: fixed` container not sticking, which misplaced content on some websites.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2082290,
+      "created": "2026-12-11T18:34:45.518793+00:00",
+      "id": 792716,
+      "is_public": true,
+      "modified": "2026-12-11T18:34:46.922493+00:00",
+      "note": "Fixed the display of date and time inputs for Right-to-left (RTL) locales.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
