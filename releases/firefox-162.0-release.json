@@ -281,6 +281,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Community"
+    },
+    {
+      "bug": 2103623,
+      "created": "2026-12-11T03:59:51.487196+00:00",
+      "id": 792715,
+      "is_public": true,
+      "modified": "2026-12-11T03:59:51.486979+00:00",
+      "note": "Some Windows users may find that Firefox stops responding at startup after updating to Firefox 162. We're aware of the issue and are actively investigating in [bug 2103623][1].\r\n\r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2103623",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Known"
     }
   ],
   "product": "Firefox",
