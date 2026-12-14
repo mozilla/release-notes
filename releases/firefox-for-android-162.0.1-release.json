@@ -19,12 +19,12 @@
       "tag": ""
     },
     {
-      "bug": 2086339,
+      "bug": null,
       "created": "2026-12-14T20:45:13.239460+00:00",
       "id": 792725,
       "is_public": true,
-      "modified": "2026-12-14T20:45:25.885326+00:00",
-      "note": "Various stability fixes. ([Bug 2086339][1])\r\n\r\n\r\n\r\n  [1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2086339",
+      "modified": "2026-12-14T21:06:52.736526+00:00",
+      "note": "Various stability fixes and [security fixes](https://www.mozilla.org/security/advisories/mfsa2026-142).",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
