@@ -7,6 +7,18 @@
   "modified": "2026-12-14T20:19:42.620419+00:00",
   "notes": [
     {
+      "bug": 2081915,
+      "created": "2026-12-14T20:33:07.402580+00:00",
+      "id": 792722,
+      "is_public": true,
+      "modified": "2026-12-14T20:33:08.062256+00:00",
+      "note": "Fixed the screen sharing prompt listing every open tab, making it hard to find and choose a window or screen to share. ([Bug 2081915][1]) \r\n\r\n[1]: https://bugzilla.mozilla.org/show_bug.cgi?id=2081915",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 90,
+      "tag": "Fixed"
+    },
+    {
       "bug": null,
       "created": "2026-12-14T20:19:14.801396+00:00",
       "id": 792720,
