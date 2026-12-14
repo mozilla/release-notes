@@ -211,6 +211,18 @@
       "tag": "New"
     },
     {
+      "bug": 1443710,
+      "created": "2026-12-14T16:42:31.704385+00:00",
+      "id": 792719,
+      "is_public": true,
+      "modified": "2026-12-14T16:42:31.704128+00:00",
+      "note": "Swiping left or right on a touchscreen now goes back or forward in history on Windows, Mac, and Linux. On Windows, this gesture is also supported with a pen.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
