@@ -223,6 +223,18 @@
       "tag": "New"
     },
     {
+      "bug": 1417767,
+      "created": "2026-12-15T17:32:32.728229+00:00",
+      "id": 792731,
+      "is_public": true,
+      "modified": "2026-12-15T17:33:28.327561+00:00",
+      "note": "Firefox on macOS now offers Close All Windows in the File menu, shown by holding the Option key when more than one window is open. It's also available with \u2318\u2325W.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
