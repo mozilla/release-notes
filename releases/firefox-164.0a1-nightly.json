@@ -211,6 +211,18 @@
       "tag": "New"
     },
     {
+      "bug": 2084901,
+      "created": "2026-12-15T13:31:52.137853+00:00",
+      "id": 792728,
+      "is_public": true,
+      "modified": "2026-12-15T13:31:52.137619+00:00",
+      "note": "Starting with Firefox 164, HDR video playback is enabled by default in Nightly on Linux when using Wayland.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
