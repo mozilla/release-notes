@@ -509,6 +509,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 1975807,
+      "created": "2026-12-15T18:35:59.584567+00:00",
+      "id": 792732,
+      "is_public": true,
+      "modified": "2026-12-15T18:36:00.356771+00:00",
+      "note": "Fixed Firefox not restoring tabs that were opened in a new window and then dragged into another window.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
