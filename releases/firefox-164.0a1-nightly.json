@@ -235,6 +235,18 @@
       "tag": "New"
     },
     {
+      "bug": 2085991,
+      "created": "2026-12-17T13:16:00.883957+00:00",
+      "id": 792733,
+      "is_public": true,
+      "modified": "2026-12-17T13:16:01.676469+00:00",
+      "note": "Starting with Firefox 164, Firefox Nightly shows the address bar result menu (the three-dot menu) as a context menu when right-clicking a result. The menu now includes \"Open in\u2026\" options to open the result in a new tab or window.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
