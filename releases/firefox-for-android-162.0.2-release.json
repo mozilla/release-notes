@@ -17,6 +17,30 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": ""
+    },
+    {
+      "bug": 2099037,
+      "created": "2026-12-18T16:28:53.581083+00:00",
+      "id": 792745,
+      "is_public": true,
+      "modified": "2026-12-18T16:30:12.044423+00:00",
+      "note": "Fixed frequent crashes on some Android 12 devices, especially Xiaomi phones. ([Bug 2099037][1])\r\n\r\n\r\n  [1]: http://bugzilla.mozilla.org/show_bug.cgi?id=2099037",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 100,
+      "tag": "Fixed"
+    },
+    {
+      "bug": 2103570,
+      "created": "2026-12-18T16:30:02.911279+00:00",
+      "id": 792746,
+      "is_public": true,
+      "modified": "2026-12-18T16:30:03.609269+00:00",
+      "note": "Fixed a brief flash when moving between pages on websites that use animated page transitions. ([Bug 2103570][1])\r\n\r\n\r\n  [1]: http://bugzilla.mozilla.org/show_bug.cgi?id=2103570",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox for Android",
