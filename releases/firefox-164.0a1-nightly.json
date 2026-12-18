@@ -247,6 +247,18 @@
       "tag": "New"
     },
     {
+      "bug": 2100154,
+      "created": "2026-12-18T13:58:39.976123+00:00",
+      "id": 792737,
+      "is_public": true,
+      "modified": "2026-12-18T13:58:40.472091+00:00",
+      "note": "[Firefox for Android][1] now offers changing the App icon when long-pressing the App icon.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
@@ -289,6 +301,18 @@
       "is_public": true,
       "modified": "2026-12-02T15:13:28.747679+00:00",
       "note": "Starting with Firefox 163, Firefox Nightly searches for an email address typed in the address bar instead of trying to open it as a website.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Changed"
+    },
+    {
+      "bug": 2090633,
+      "created": "2026-12-18T13:56:27.173855+00:00",
+      "id": 792736,
+      "is_public": true,
+      "modified": "2026-12-18T13:56:27.173643+00:00",
+      "note": "On macOS, Firefox now groups its find commands under Edit > Find, where you can also choose Find Previous.",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
