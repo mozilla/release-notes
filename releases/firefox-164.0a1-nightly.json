@@ -581,6 +581,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 1979910,
+      "created": "2026-12-18T15:00:33.046290+00:00",
+      "id": 792738,
+      "is_public": true,
+      "modified": "2026-12-18T15:00:33.045929+00:00",
+      "note": "Fixed the `:host:has()` selector not matching a shadow host that contains a matching element in its shadow tree.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
