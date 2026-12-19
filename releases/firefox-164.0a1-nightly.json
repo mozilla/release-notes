@@ -283,18 +283,6 @@
       "tag": "Changed"
     },
     {
-      "bug": 2094146,
-      "created": "2026-11-19T15:43:14.232849+00:00",
-      "id": 792572,
-      "is_public": true,
-      "modified": "2026-12-02T15:13:28.747679+00:00",
-      "note": "Starting with Firefox 162, Nightly builds no longer allow cookies on pages opened from local files (`file:` URLs).",
-      "progressive_rollout": false,
-      "relevant_countries": [],
-      "sort_num": 0,
-      "tag": "Changed"
-    },
-    {
       "bug": 1641584,
       "created": "2026-11-27T18:13:18.292197+00:00",
       "id": 792603,
@@ -325,6 +313,18 @@
       "is_public": true,
       "modified": "2026-12-18T13:56:27.173643+00:00",
       "note": "On macOS, Firefox now groups its find commands under Edit > Find, where you can also choose Find Previous.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Changed"
+    },
+    {
+      "bug": 2107394,
+      "created": "2026-12-19T14:08:51.764537+00:00",
+      "id": 792750,
+      "is_public": true,
+      "modified": "2026-12-19T14:08:52.299538+00:00",
+      "note": "Firefox no longer allows cookies on pages opened from local files (file: URLs).",
       "progressive_rollout": false,
       "relevant_countries": [],
       "sort_num": 0,
