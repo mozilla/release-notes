@@ -605,6 +605,18 @@
       "relevant_countries": [],
       "sort_num": 0,
       "tag": "Fixed"
+    },
+    {
+      "bug": 2101515,
+      "created": "2026-12-20T15:40:58.736515+00:00",
+      "id": 792751,
+      "is_public": true,
+      "modified": "2026-12-20T15:40:58.736295+00:00",
+      "note": "Fixed tabs shifting away from the mouse when closing several tabs in a row in a tab strip that scrolls.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "Fixed"
     }
   ],
   "product": "Firefox",
