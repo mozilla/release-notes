@@ -283,6 +283,18 @@
       "tag": "New"
     },
     {
+      "bug": 2100544,
+      "created": "2026-12-24T21:02:51.457175+00:00",
+      "id": 792756,
+      "is_public": true,
+      "modified": "2026-12-24T21:02:52.043840+00:00",
+      "note": "[Firefox for Android's][1] protections dashboard now lists the domains blocked in each category and shows 30-day and all-time tracker counts.\r\n\r\n\r\n  [1]: https://play.google.com/store/apps/details?id=org.mozilla.fenix",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
