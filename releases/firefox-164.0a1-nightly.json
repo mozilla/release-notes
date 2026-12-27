@@ -295,6 +295,18 @@
       "tag": "New"
     },
     {
+      "bug": 2105407,
+      "created": "2026-12-27T15:07:38.401260+00:00",
+      "id": 792757,
+      "is_public": true,
+      "modified": "2026-12-27T15:07:38.401012+00:00",
+      "note": "Starting with Firefox 164, Firefox Nightly shows suggestions directly in the search box of a new private tab, where you can also switch search engines using the unified search button, just like in the address bar.",
+      "progressive_rollout": false,
+      "relevant_countries": [],
+      "sort_num": 0,
+      "tag": "New"
+    },
+    {
       "bug": 2085310,
       "created": "2026-10-29T13:42:18.572273+00:00",
       "id": 792459,
